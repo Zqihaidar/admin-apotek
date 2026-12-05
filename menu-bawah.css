@@ -1,0 +1,22 @@
+/* ===== MENU BAWAH (HP) =====
+   Hanya mengatur tampilan menu bawah. Berlaku sama di semua halaman.
+   Jarak scroll tiap halaman diatur di file halaman masing-masing. */
+@media(max-width:999px){
+ html body .bottomnav{
+  width:min(calc(100% - 24px),440px);height:62px;padding:6px;gap:2px;justify-content:space-between;
+  background:linear-gradient(180deg,#ebf1ff 0%,#f6f8ff 55%,#fff 100%);
+  border-radius:26px;border:1px solid #ffffffd9;
+  box-shadow:0 12px 32px #1b263d2b,0 2px 6px #1b263d12,0 0 0 1px #e3e8f4;
+ }
+ html body .bn-item{flex:1 1 auto;min-width:max-content;height:48px;padding:0 4px;gap:5px;border-radius:20px;color:#7b8494;background:transparent;transition:background-color .26s ease,color .2s,box-shadow .26s ease,flex-grow .26s ease}
+ html body .bn-item svg{width:18px;height:18px}
+ html body .bn-label{flex:none;max-width:none;padding:0;opacity:1;overflow:visible;text-overflow:clip;white-space:nowrap;font-size:.7rem;font-weight:500;letter-spacing:.01em}
+ html body .bn-item.current{flex-grow:1.2;padding:0 6px;color:#fff;background:#202630;box-shadow:0 6px 16px #20263040}
+ html body .bn-item.current .bn-label{max-width:none;padding:0;font-weight:700;font-size:.74rem}
+ html body .bn-item:focus-visible{outline:2px solid #202630;outline-offset:-2px}
+}
+@media(max-width:360px){
+ html body .bn-item:not(.current) .bn-label{display:none}
+ html body .bn-item:not(.current){flex:0 0 auto;min-width:44px;padding:0 10px}
+ html body .bn-item.current{flex:1 1 auto}
+}
